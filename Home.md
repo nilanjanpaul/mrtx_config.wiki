@@ -1,6 +1,6 @@
 # Multi-channel Uhd STreamer
 
-=== Description ===
+## Description
 A high-level application to stream real-time samples from multiple IP addressable USRP devices. 
 
 === How it works (without going into the source-code :-D ===
